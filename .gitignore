@@ -1,0 +1,15 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+dataset/
+runs/
+logs/
+outputs/
+colab_dataset.zip
+pyproject.toml
+*.pt
+!/models/best.pt

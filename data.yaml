@@ -1,0 +1,9 @@
+train: dataset/train/images
+val: dataset/valid/images
+test: dataset/test/images
+names:
+  0: bubble
+  1: crack
+  2: dots
+  3: other-defect
+  4: scratch
