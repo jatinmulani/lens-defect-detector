@@ -4,7 +4,6 @@ import sys
 from datetime import datetime
 from pathlib import Path
 import cv2
-from ultralytics import YOLO
 from src.logger import logging
 from src.exception import CustomException
 
@@ -14,6 +13,7 @@ def load_model(model_path="models/best.pt"):
     try:
         if not os.path.isfile(model_path):
             raise FileNotFoundError(f"Model weights not found: {model_path}. Train the model first.")
+        from ultralytics import YOLO
         model = YOLO(model_path)
         logging.info("[src.detect] model loaded: %s", model_path)
         return model
